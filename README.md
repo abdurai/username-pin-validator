@@ -29,3 +29,14 @@ A Python command-line utility that prompts users to input a username and a PIN c
 2. Run the script:
    ```bash
    python main.py
+
+   
+## Validator be like:
+Enter a username: qwerty
+Your username has been verified as 'qwerty'!
+Enter a PIN-Code: 123123
+Your PIN-Code has been verified as 123123!
+
+Congratulations!
+Your username is 'qwerty'
+Your PIN-Code is '123123'
